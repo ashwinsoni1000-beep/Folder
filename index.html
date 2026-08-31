@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My PDF Collection</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      padding: 20px;
+      background-color: #f4f6f8;
+      color: #333;
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 20px;
+    }
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .pdf-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 20px;
+      background: #ffffff;
+      border-radius: 8px;
+      text-decoration: none;
+      color: #2c3e50;
+      font-weight: 600;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+      border: 1px solid #e0e0e0;
+    }
+    .pdf-card:active {
+      background: #eef7ee;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>📚 My PDF Documents</h1>
+
+  <div class="container">
+    <!-- REPLACE THE href VALUE WITH YOUR EXACT PDF FILENAMES -->
+    <a class="pdf-card" href="jm1" target="_blank">
+      <a class="pdf-card" href="jm2" target="_blank">
+      <span>📄 Open First PDF</span>
+      <span>➡️</span>
+    </a>
+
+    <a class="pdf-card" href="your_second_file.pdf" target="_blank">
+      <span>📄 Open Second PDF</span>
+      <span>➡️</span>
+    </a>
+  </div>
+
+</body>
+</html>
